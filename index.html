@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Haynes Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVIGATION BAR -->
+<nav class="navbar">
+    <h1 class="logo">G.H.</h1>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#psychology">Psychology</a></li>
+        <li><a href="#volunteer">Volunteer</a></li>
+        <li><a href="#music">Music</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <h2>Gabriel Haynes</h2>
+    <p>Student • Counselor • Volunteer • Psychology Enthusiast</p>
+</header>
+
+<!-- IMAGE CAROUSEL -->
+<section class="carousel-section">
+    <h2>Gallery</h2>
+    <div class="carousel">
+        <button class="carousel-btn left">&#10094;</button>
+        <img id="carousel-img" src="" alt="Carousel Image">
+        <button class="carousel-btn right">&#10095;</button>
+    </div>
+
+    <input type="file" id="carousel-upload" accept="image/*" multiple>
+    <p class="upload-note">Upload multiple images to build your carousel.</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="content-section">
+    <h2>About Me</h2>
+    <img id="about-img" class="section-img" src="" alt="Insert image">
+    <p contenteditable="true">Write about yourself here.</p>
+</section>
+
+<!-- PSYCHOLOGY -->
+<section id="psychology" class="content-section">
+    <h2>Academic Interest: Psychology</h2>
+    <img id="psych-img" class="section-img" src="" alt="Insert image">
+    <p contenteditable="true">Describe your interest in psychology here.</p>
+</section>
+
+<!-- VOLUNTEER -->
+<section id="volunteer" class="content-section">
+    <h2>Volunteer Work</h2>
+    <img id="volunteer-img" class="section-img" src="" alt="Insert image">
+    <ul contenteditable="true">
+        <li>Little Friends For Peace — Counselor</li>
+        <li>Montessori Public School of Arlington — Volunteer</li>
+    </ul>
+</section>
+
+<!-- MUSIC -->
+<section id="music" class="content-section">
+    <h2>Music</h2>
+    <img id="music-img" class="section-img" src="" alt="Insert image">
+    <p contenteditable="true">Talk about your music interests here.</p>
+
+    <h3>Music Player</h3>
+    <audio id="audio-player" controls></audio>
+    <input type="file" id="audio-upload" accept="audio/*">
+</section>
+
+<!-- AWARDS -->
+<section id="awards" class="content-section">
+    <h2>Awards & Certifications</h2>
+    <img id="awards-img" class="section-img" src="" alt="Insert image">
+    <ul contenteditable="true">
+        <li>Workplace Readiness Test (2024)</li>
+        <li>2nd Place — Stock Market Game (2025)</li>
+        <li>District Semi-finalist — Oratorical Contest (2025)</li>
+    </ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="content-section">
+    <h2>Contact Information</h2>
+    <img id="contact-img" class="section-img" src="" alt="Insert image">
+    <p contenteditable="true">
+        Email: gabrielphaynes@gmail.com<br>
+        Phone: 703-839-2080<br>
+        Location: Arlington, VA
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Gabriel Haynes</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
